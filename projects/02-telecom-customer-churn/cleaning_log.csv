@@ -1,0 +1,7 @@
+﻿step,detail,rows_or_cells_affected,columns
+Load,"Received 7,043 rows x 21 columns",7043,
+Trim text,Removed stray leading/trailing/double spaces,11,
+Placeholders -> missing,"Converted placeholders such as '', 'N/A', '-' to true missing values",11,TotalCharges
+Numbers stored as text,Converted text to numeric: TotalCharges,1,TotalCharges
+Numeric blanks kept,Missing numbers are NOT imputed (no invented data); analyses use available values. TotalCharges: 11,11,TotalCharges
+Result,"Clean table: 7,043 rows x 21 columns (0 rows removed in total)",7043,

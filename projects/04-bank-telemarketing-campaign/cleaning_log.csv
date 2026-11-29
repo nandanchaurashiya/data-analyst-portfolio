@@ -1,0 +1,4 @@
+﻿step,detail,rows_or_cells_affected,columns
+Load,"Received 41,188 rows x 21 columns",41188,
+Remove duplicates,Dropped 12 exact duplicate row(s) (0.0%),12,
+Result,"Clean table: 41,176 rows x 21 columns (12 rows removed in total)",41176,

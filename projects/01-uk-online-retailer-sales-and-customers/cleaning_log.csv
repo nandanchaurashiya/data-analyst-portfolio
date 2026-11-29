@@ -1,0 +1,10 @@
+﻿step,detail,rows_or_cells_affected,columns
+Load,"Received 1,067,371 rows x 8 columns",1067371,
+Trim text,Removed stray leading/trailing/double spaces,247907,
+Placeholders -> missing,"Converted placeholders such as '', 'N/A', '-' to true missing values",878,"Description, Country"
+Restore integer type,Whole-number columns held as decimals only because of blanks: Customer ID,1,Customer ID
+Remove duplicates,"Dropped 34,335 exact duplicate row(s) (3.2%)",34335,
+Derived measure,Created 'Revenue' = Quantity x Price (no revenue column was supplied),1033036,Revenue
+Label missing categories,"'Country': 752 blank(s) labelled 'Unknown' (kept visible, not dropped)",752,Country
+Numeric blanks kept,"Missing numbers are NOT imputed (no invented data); analyses use available values. Customer ID: 235,151",235151,Customer ID
+Result,"Clean table: 1,033,036 rows x 9 columns (34,335 rows removed in total)",1033036,

@@ -1,0 +1,4 @@
+﻿step,detail,rows_or_cells_affected,columns
+Load,"Received 14,999 rows x 10 columns",14999,
+Remove duplicates,"Dropped 3,008 exact duplicate row(s) (20.1%) - high share, verify the source",3008,
+Result,"Clean table: 11,991 rows x 10 columns (3,008 rows removed in total)",11991,

@@ -1,0 +1,14 @@
+﻿step,detail,rows_or_cells_affected,columns
+Load,"Received 50,000 rows x 29 columns",50000,
+Trim text,Removed stray leading/trailing/double spaces,61039,
+Placeholders -> missing,"Converted placeholders such as '', 'N/A', '-' to true missing values",50043,"contributing_factor_vehicle_1, contributing_factor_vehicle_2, contributing_factor_vehicle_3, contributing_factor_vehicle_4, contributing_factor_vehicle_5"
+Drop empty columns,"Dropped 6 column(s) that are >= 90% empty: contributing_factor_vehicle_3, contributing_factor_vehicle_4, contributing_factor_vehicle_5, vehicle_type_code_3, vehicle_type_code_4, vehicle_type_code_5",6,"contributing_factor_vehicle_3, contributing_factor_vehicle_4, contributing_factor_vehicle_5, vehicle_type_code_3, vehicle_type_code_4, vehicle_type_code_5"
+Dates stored as text,Parsed to real dates: crash_date,1,crash_date
+Derived measure,Created 'crash_hour' (hour of day 0-23) from clock time 'crash_time',50000,crash_hour
+Unify category spelling,'vehicle_type_code1': merged 49 spelling/case variant(s),154,vehicle_type_code1
+Unify category spelling,'vehicle_type_code2': merged 59 spelling/case variant(s),183,vehicle_type_code2
+Restore integer type,Whole-number columns held as decimals only because of blanks: zip_code,1,zip_code
+Label missing categories,"'borough': 15,483 blank(s) labelled 'Unknown' (kept visible, not dropped)",15483,borough
+Label missing categories,"'contributing_factor_vehicle_2': 43,957 blank(s) labelled 'Unknown' (kept visible, not dropped)",43957,contributing_factor_vehicle_2
+Numeric blanks kept,"Missing numbers are NOT imputed (no invented data); analyses use available values. zip_code: 15,501; latitude: 3,033; longitude: 3,033",21567,"zip_code, latitude, longitude"
+Result,"Clean table: 50,000 rows x 24 columns (0 rows removed in total)",50000,
