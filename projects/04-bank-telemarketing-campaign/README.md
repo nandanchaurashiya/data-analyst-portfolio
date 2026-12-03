@@ -50,11 +50,11 @@ Every step is in [cleaning_log.csv](cleaning_log.csv) and in the dashboard's Cle
 
 ## 6. Findings
 
-### 1. Poutcome is a top driver of term-deposit subscription (5.8x at 'success')
+### 1. Previous campaign outcome goes most strongly with term-deposit subscription (5.8x at 'success')
 
 Term-deposit subscription rate is 65.1% where Poutcome = 'success' versus 11.3% overall (5.8x), and only 8.8% for 'nonexistent'. The 'success' group is 3% of contacts but 19% of all term-deposit subscription events.
 
-![Poutcome is a top driver of term-deposit subscription (5.8x at 'success')](charts/F05_driver.png)
+![Previous campaign outcome goes most strongly with term-deposit subscription (5.8x at 'success')](charts/F05_driver.png)
 
 **So what:** Focus acquisition and outreach on Poutcome = 'success': it converts 5.8x better than average; reduce spend on 'nonexistent'.
 
@@ -66,19 +66,19 @@ The term-deposit subscription rate in this group is 59.7% (5.3x the overall 11.3
 
 **So what:** Prioritise this segment in targeting: it offers the best return per contact.
 
-### 3. Month is a top driver of term-deposit subscription (4.5x at 'mar')
+### 3. Month goes most strongly with term-deposit subscription (4.5x at 'mar')
 
 Term-deposit subscription rate is 50.5% where Month = 'mar' versus 11.3% overall (4.5x), and only 6.4% for 'may'. The 'mar' group is 1% of contacts but 6% of all term-deposit subscription events.
 
-![Month is a top driver of term-deposit subscription (4.5x at 'mar')](charts/F06_driver.png)
+![Month goes most strongly with term-deposit subscription (4.5x at 'mar')](charts/F06_driver.png)
 
 **So what:** Focus acquisition and outreach on Month = 'mar': it converts 4.5x better than average; reduce spend on 'may'.
 
-### 4. Previous is a top driver of term-deposit subscription (5.3x at '3')
+### 4. Number of earlier contacts goes most strongly with term-deposit subscription (5.3x at '3')
 
 Term-deposit subscription rate is 59.3% where Previous = '3' versus 11.3% overall (5.3x), and only 8.8% for '0'. The '3' group is 1% of contacts but 3% of all term-deposit subscription events.
 
-![Previous is a top driver of term-deposit subscription (5.3x at '3')](charts/F07_driver.png)
+![Number of earlier contacts goes most strongly with term-deposit subscription (5.3x at '3')](charts/F07_driver.png)
 
 **So what:** Focus acquisition and outreach on Previous = '3': it converts 5.3x better than average; reduce spend on '0'.
 
@@ -108,13 +108,13 @@ Term-deposit subscription occurs in 11.3% of contacts (4,639 of 41,176). The rec
 ## 7. Recommendations, in order
 
 1. Focus acquisition and outreach on Poutcome = 'success': it converts 5.8x better than average; reduce spend on 'nonexistent'.  
-   *Basis: Poutcome is a top driver of term-deposit subscription (5.8x at 'success')*
+   *Basis: Previous campaign outcome goes most strongly with term-deposit subscription (5.8x at 'success')*
 2. Prioritise this segment in targeting: it offers the best return per contact.  
    *Basis: Highest-impact segment: Poutcome = success and Previous = 1*
 3. Focus acquisition and outreach on Month = 'mar': it converts 4.5x better than average; reduce spend on 'may'.  
-   *Basis: Month is a top driver of term-deposit subscription (4.5x at 'mar')*
+   *Basis: Month goes most strongly with term-deposit subscription (4.5x at 'mar')*
 4. Focus acquisition and outreach on Previous = '3': it converts 5.3x better than average; reduce spend on '0'.  
-   *Basis: Previous is a top driver of term-deposit subscription (5.3x at '3')*
+   *Basis: Number of earlier contacts goes most strongly with term-deposit subscription (5.3x at '3')*
 5. Nr.Employed describes the conditions when the contact was created, not the contact itself: use it to time campaigns and set expectations (favourable vs unfavourable periods), not to decide who to target.  
    *Basis: Market context: term-deposit subscription varies strongly with Nr.Employed (5.0x at '5008.7')*
 

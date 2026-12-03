@@ -27,7 +27,7 @@ Questions to answer:
 
 | Metric | Value |
 |---|---|
-| Total Monthly Charges | 456,117 |
+| Total Monthly Charges (currency not stated in the source) | 456,117 |
 | Records analysed | 7,043 |
 | Unique customers | 7,043 |
 | Churn rate | 26.5% (1,869 of 7,043 customers) |
@@ -55,27 +55,27 @@ Every step is in [cleaning_log.csv](cleaning_log.csv) and in the dashboard's Cle
 
 ## 6. Findings
 
-### 1. Contract is a top driver of churn (1.6x at 'Month-to-month')
+### 1. Contract goes most strongly with churn (1.6x at 'Month-to-month')
 
 Churn rate is 42.7% where Contract = 'Month-to-month' versus 26.5% overall (1.6x), and only 2.8% for 'Two year'. The 'Month-to-month' group is 55% of customers but 89% of all churn events.
 
-![Contract is a top driver of churn (1.6x at 'Month-to-month')](charts/F05_driver.png)
+![Contract goes most strongly with churn (1.6x at 'Month-to-month')](charts/F05_driver.png)
 
 **So what:** Target Contract = 'Month-to-month' with a dedicated retention/mitigation play; it concentrates 89% of churn events. Track this segment's rate monthly.
 
-### 2. Tenure is a top driver of churn (2.0x at 'up to 6')
+### 2. Tenure goes most strongly with churn (2.0x at 'up to 6')
 
 Churn rate moves with Tenure: above 60 -> 6.6% versus up to 6 -> 52.9% (overall 26.5%). The highest band is 2.0x the average and holds 42% of all events. Direction: higher values -> fewer churn.
 
-![Tenure is a top driver of churn (2.0x at 'up to 6')](charts/F06_driver.png)
+![Tenure goes most strongly with churn (2.0x at 'up to 6')](charts/F06_driver.png)
 
 **So what:** Target Tenure = 'up to 6' with a dedicated retention/mitigation play; it concentrates 42% of churn events. Track this segment's rate monthly.
 
-### 3. Online Security is a top driver of churn (1.6x at 'No')
+### 3. Online Security goes most strongly with churn (1.6x at 'No')
 
 Churn rate is 41.8% where Online Security = 'No' versus 26.5% overall (1.6x), and only 7.4% for 'No internet service'. The 'No' group is 50% of customers but 78% of all churn events.
 
-![Online Security is a top driver of churn (1.6x at 'No')](charts/F07_driver.png)
+![Online Security goes most strongly with churn (1.6x at 'No')](charts/F07_driver.png)
 
 **So what:** Target Online Security = 'No' with a dedicated retention/mitigation play; it concentrates 78% of churn events. Track this segment's rate monthly.
 
@@ -106,11 +106,11 @@ Internet Service: 'Fiber optic' leads with 283.3K (62.1% of total monthly charge
 ## 7. Recommendations, in order
 
 1. Target Contract = 'Month-to-month' with a dedicated retention/mitigation play; it concentrates 89% of churn events. Track this segment's rate monthly.  
-   *Basis: Contract is a top driver of churn (1.6x at 'Month-to-month')*
+   *Basis: Contract goes most strongly with churn (1.6x at 'Month-to-month')*
 2. Target Tenure = 'up to 6' with a dedicated retention/mitigation play; it concentrates 42% of churn events. Track this segment's rate monthly.  
-   *Basis: Tenure is a top driver of churn (2.0x at 'up to 6')*
+   *Basis: Tenure goes most strongly with churn (2.0x at 'up to 6')*
 3. Target Online Security = 'No' with a dedicated retention/mitigation play; it concentrates 78% of churn events. Track this segment's rate monthly.  
-   *Basis: Online Security is a top driver of churn (1.6x at 'No')*
+   *Basis: Online Security goes most strongly with churn (1.6x at 'No')*
 4. Prioritise this segment for the first pilot: it is where an intervention removes the most events per effort.  
    *Basis: Highest-impact segment: Contract = Month-to-month and Online Security = No*
 5. Internet Service is highly concentrated: protect the 'Fiber optic' base and test whether growth in smaller groups is being under-served.  

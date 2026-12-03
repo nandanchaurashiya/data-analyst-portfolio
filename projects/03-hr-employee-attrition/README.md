@@ -51,27 +51,27 @@ Every step is in [cleaning_log.csv](cleaning_log.csv) and in the dashboard's Cle
 
 ## 6. Findings
 
-### 1. Number Project is a top driver of attrition (6.0x at '7')
+### 1. Number of projects goes most strongly with attrition (6.0x at '7')
 
 Attrition rate is 100.0% where Number Project = '7' versus 16.6% overall (6.0x), and only 1.1% for '3'. The '7' group is 1% of employees but 7% of all attrition events.
 
-![Number Project is a top driver of attrition (6.0x at '7')](charts/F04_driver.png)
+![Number of projects goes most strongly with attrition (6.0x at '7')](charts/F04_driver.png)
 
 **So what:** Target Number Project = '7' with a dedicated retention/mitigation play; it concentrates 7% of attrition events. Track this segment's rate monthly.
 
-### 2. Satisfaction Level is a top driver of attrition (2.9x at 'up to 0.43')
+### 2. Satisfaction Level goes most strongly with attrition (2.9x at 'up to 0.43')
 
 Attrition rate moves with Satisfaction Level: 0.59 to 0.73 -> 3.1% versus up to 0.43 -> 47.5% (overall 16.6%). The highest band is 2.9x the average and holds 60% of all events. Direction: higher values -> fewer attrition.
 
-![Satisfaction Level is a top driver of attrition (2.9x at 'up to 0.43')](charts/F05_driver.png)
+![Satisfaction Level goes most strongly with attrition (2.9x at 'up to 0.43')](charts/F05_driver.png)
 
 **So what:** Target Satisfaction Level = 'up to 0.43' with a dedicated retention/mitigation play; it concentrates 60% of attrition events. Track this segment's rate monthly.
 
-### 3. Time Spend Company is a top driver of attrition (2.7x at '5')
+### 3. Years at the company goes most strongly with attrition (2.7x at '5')
 
 Attrition rate is 45.4% where Time Spend Company = '5' versus 16.6% overall (2.7x), and only 0.0% for '7'. The '5' group is 9% of employees but 24% of all attrition events.
 
-![Time Spend Company is a top driver of attrition (2.7x at '5')](charts/F06_driver.png)
+![Years at the company goes most strongly with attrition (2.7x at '5')](charts/F06_driver.png)
 
 **So what:** Target Time Spend Company = '5' with a dedicated retention/mitigation play; it concentrates 24% of attrition events. Track this segment's rate monthly.
 
@@ -94,11 +94,11 @@ Attrition occurs in 16.6% of employees (1,991 of 11,991). The recorded attribute
 ## 7. Recommendations, in order
 
 1. Target Number Project = '7' with a dedicated retention/mitigation play; it concentrates 7% of attrition events. Track this segment's rate monthly.  
-   *Basis: Number Project is a top driver of attrition (6.0x at '7')*
+   *Basis: Number of projects goes most strongly with attrition (6.0x at '7')*
 2. Target Satisfaction Level = 'up to 0.43' with a dedicated retention/mitigation play; it concentrates 60% of attrition events. Track this segment's rate monthly.  
-   *Basis: Satisfaction Level is a top driver of attrition (2.9x at 'up to 0.43')*
+   *Basis: Satisfaction Level goes most strongly with attrition (2.9x at 'up to 0.43')*
 3. Target Time Spend Company = '5' with a dedicated retention/mitigation play; it concentrates 24% of attrition events. Track this segment's rate monthly.  
-   *Basis: Time Spend Company is a top driver of attrition (2.7x at '5')*
+   *Basis: Years at the company goes most strongly with attrition (2.7x at '5')*
 4. Prioritise this segment for the first pilot: it is where an intervention removes the most events per effort.  
    *Basis: Highest-impact segment: Number Project = 2 and Time Spend Company = 3*
 
